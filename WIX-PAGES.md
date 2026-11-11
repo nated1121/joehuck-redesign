@@ -42,6 +42,7 @@ pages live at `/electrical-panel-upgrade` style addresses, so use
 | `wix/services.csv` | 22 rows, one per service page |
 | `wix/service-areas.csv` | 12 rows, one per town page |
 | `wix/service-list.csv` | 54 rows: every service box on the three category pages, including the 32 services without their own page |
+| `wix/area-list.csv` | 20 rows: every town card on the Service Areas page, including the 8 towns without their own page |
 | `wix/redirects.csv` | 301 redirects from the old site's URLs to the new pages, plus `/services` → homepage |
 
 `build.py` regenerates them from the content files, so if the copy changes,
@@ -173,7 +174,10 @@ Copy the words from the coded preview page for each.
 
 ## 7. Service Areas, About, Contact
 
-- **Service Areas:** hero, why us, then one strip per region ("Near Yardley", "Central Bucks", "Upper Bucks"), each with a repeater connected to `Service Areas` filtered by `region`, and a plain text line for the towns without a page ("Also serving Lower Makefield and Southampton. Call to schedule." and so on, as in the preview). Upper Bucks has no pages, so it's just the heading and the text line.
+- **Service Areas:** hero, why us, then one strip per region (backgrounds alternate paper / white / paper): label with the town count ("12 TOWNS", "5 TOWNS", "3 TOWNS"), H2 ("Near Yardley", "Central Bucks", "Upper Bucks"), the region's one-line intro, and **a card for every town**, 3 per row, like the service cards on the category pages. Towns with a page get "Electrician in {town} →" linked to that page; the 8 without a page get **Call now** linked to `tel:+12159064634`.
+  - Import `wix/area-list.csv` as a collection **Area List** (20 rows; set `order` to Number and `buttonLink` to URL). It's separate from `Service Areas` for the same reason as Service List: a collection with a dynamic page makes a page for every row.
+  - In each region strip, a repeater connected to Area List, filtered `region` = that region, sorted by `order`. Card: H3 bound to `title`, text bound to `summary`, text button bound to `buttonLabel` with its link bound to `buttonLink`.
+  - Building it by hand instead: it's 20 cards (12 + 5 + 3), copy from `wix/area-list.csv` row by row.
 - **About:** hero, then the article text in a 760px column, then the Meet the Local Team strip (copy it from the homepage).
 - **Contact:** hero with the form, then 2 columns: business name, address, phone and the "Tell us what's going on…" paragraph | a Google Maps element.
 

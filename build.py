@@ -859,7 +859,15 @@ def town_list(site):
     out = []
     for key, _, _ in REGIONS:
         out += [sl for sl in site.area_order if site.areas[sl]["meta"]["region"] == key]
-        out += [name for name, reg in C.TOWNS_WITHOUT_PAGES if reg == key]
+        out += [name for name, reg, _ in C.TOWNS_WITHOUT_PAGES if reg == key]
+    return out
+
+
+def area_boxes(site, key):
+    """Every town card in a region: (town, card text, page path or None). Towns with a page come first."""
+    out = [(site.areas[sl]["meta"]["town"], site.areas[sl]["meta"]["blurb"], site.areas[sl]["path"])
+           for sl in site.area_order if site.areas[sl]["meta"]["region"] == key]
+    out += [(name, text, None) for name, reg, text in C.TOWNS_WITHOUT_PAGES if reg == key]
     return out
 
 
@@ -867,17 +875,14 @@ def areas_index_extra(site):
     def f(p):
         out = []
         for i, (key, title, intro) in enumerate(REGIONS):
-            towns = [site.areas[sl] for sl in site.area_order if site.areas[sl]["meta"]["region"] == key]
-            also = [name for name, reg in C.TOWNS_WITHOUT_PAGES if reg == key]
-            cards = text_cards(p, [(a["path"], a["meta"]["town"] + ", PA", a["meta"]["blurb"], "Electrician in " + a["meta"]["town"]) for a in towns]) if towns else ""
-            also_line = f'<p class="ip-also">{"Also serving" if towns else "Serving"} {", ".join(also[:-1]) + " and " + also[-1] if len(also) > 1 else also[0]}. Call to schedule.</p>' if also else ""
+            boxes = area_boxes(site, key)
+            cards = text_cards(p, [(path, f"{name}, PA", text, f"Electrician in {name}") for name, text, path in boxes])
             bg = " hp-paper" if i % 2 == 0 else ""
             out.append(f'''
   <section class="hp-sec{bg}" id="{key}">
     <div class="wrap">
-      {ip_head(f"{len(towns) + len(also)} towns", title, esc(intro))}
+      {ip_head(f"{len(boxes)} towns", title, esc(intro))}
       {cards}
-      {also_line}
     </div>
   </section>''')
         return "".join(out)
@@ -1464,6 +1469,15 @@ def wix_export(site):
                          "buttonLabel": "Learn more" if path else "Call now",
                          "buttonLink": wix_url(site, path) if path else f"tel:{C.PHONE_E164}"})
     write_csv(out_dir / "service-list.csv", rows)
+
+    # every town card on the Service Areas page, for the repeater there
+    rows = []
+    for key, region, _ in REGIONS:
+        for n, (name, text, path) in enumerate(area_boxes(site, key), 1):
+            rows.append({"title": f"{name}, PA", "region": region, "order": n, "summary": text,
+                         "buttonLabel": f"Electrician in {name}" if path else "Call now",
+                         "buttonLink": wix_url(site, path) if path else f"tel:{C.PHONE_E164}"})
+    write_csv(out_dir / "area-list.csv", rows)
 
     # 301s for the Wix URL Redirect Manager: the old site's URLs -> the new Wix pages
     with open(out_dir / "redirects.csv", "w", newline="", encoding="utf-8") as fh:

@@ -311,16 +311,15 @@ H1  Electrician Service Areas Around Yardley, PA
 Label (plain text): 12 TOWNS
 H2  Near Yardley
     Paragraph
-    Cards ×10 (H3 title + paragraph + link)
-    Paragraph
+    Cards ×12 (H3 title + paragraph + link)
 Label (plain text): 5 TOWNS
 H2  Central Bucks
     Paragraph
-    Cards ×2 (H3 title + paragraph + link): Warminster, PA, Doylestown, PA
-    Paragraph
+    Cards ×5 (H3 title + paragraph + link): Warminster, PA, Doylestown, PA, Richboro, PA, Warrington, PA, Chalfont, PA
 Label (plain text): 3 TOWNS
 H2  Upper Bucks
-    Paragraph ×2
+    Paragraph
+    Cards ×3 (H3 title + paragraph + link): Perkasie, PA, Sellersville, PA, Quakertown, PA
 H2  Need an Electrician You Can Trust?
     Button: Or request an estimate online
 ```
