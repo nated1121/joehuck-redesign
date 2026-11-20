@@ -117,14 +117,11 @@ HUB_GBP = {"i": ["Smart home wiring", "Doorbell installation", "Low voltage wiri
 # Service-area towns listed on the site without a page of their own (region shown on the Service Areas page)
 # (town, region, card text). They get a card on the Service Areas page with a Call now link.
 TOWNS_WITHOUT_PAGES = [
-    ("Lower Makefield", "lower", "The township that surrounds Yardley Borough. Panel upgrades, EV chargers, recessed lighting and repairs in homes from the 1950s to today."),
     ("Southampton", "lower", "Upper Southampton's ranchers, splits and colonials. Panel upgrades, basement wiring, recessed lighting and repairs."),
     ("Richboro", "central", "Richboro, Holland and Churchville in Northampton Township. Panel upgrades, EV chargers, pools, basements and lighting."),
     ("Warrington", "central", "Warrington Township's newer neighborhoods along the Route 611 corridor. EV chargers, basements, recessed lighting and panel upgrades."),
     ("Chalfont", "central", "Chalfont Borough and the neighborhoods of New Britain Township. Panel upgrades, basements, lighting and repairs."),
-    ("Perkasie", "upper", "Perkasie's historic borough homes and surrounding neighborhoods. Panel upgrades with the borough utility, rewiring and repairs."),
-    ("Sellersville", "upper", "Sellersville's historic borough homes and nearby neighborhoods. Rewiring, panel upgrades, lighting and repairs."),
-    ("Quakertown", "upper", "Quakertown Borough and the surrounding townships. Panel upgrades with the borough utility, rewiring, lighting and repairs."),
+    ("Buckingham", "central", "Farmhouses, barns and newer homes across Buckingham Township, around Furlong, Lahaska and Holicong. Rewiring, barn and outbuilding wiring, panel upgrades and lighting."),
 ]
 REMOVED_AREAS = ["lower-makefield", "southampton", "richboro", "warrington", "chalfont", "perkasie", "sellersville", "quakertown"]
 
@@ -185,3 +182,8 @@ SERVICE_ORDER = [
     "garage-lighting-installation",
     "lighting-repair",
 ]
+
+# Town list on the homepage, in the order of the Wix build (3 columns, filled top to bottom)
+HOME_TOWNS = ["Yardley", "Buckingham", "Newtown", "Washington Crossing", "New Hope", "Richboro",
+              "Fairless Hills", "Morrisville", "Bristol", "Bensalem", "Feasterville", "Southampton",
+              "Warminster", "Warrington", "Doylestown", "Chalfont", "Langhorne", "Levittown"]

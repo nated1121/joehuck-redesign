@@ -25,6 +25,7 @@ individual pages. The services hub is split into the three GBP categories.
 │   ├── Near Yardley (10):  Newtown, Washington Crossing, New Hope, Langhorne, Levittown,
 │   │                       Fairless Hills, Morrisville, Bristol, Bensalem, Feasterville
 │   └── Central Bucks (2):  Warminster, Doylestown
+│       (+ 5 towns as cards only: Southampton, Richboro, Warrington, Chalfont, Buckingham)
 ├── /about/
 └── /contact/                       Use as the GBP booking link (Step 3.iv)
 ```
@@ -120,11 +121,12 @@ marked up with FAQ schema.
 | Bucks County | Service Areas hub + schema `areaServed` |
 | Newtown, Washington Crossing, New Hope, Langhorne, Levittown, Fairless Hills, Morrisville, Bristol, Bensalem, Feasterville | Near Yardley pages |
 | Warminster, Doylestown | Central Bucks pages (large markets worth an organic page) |
-| Lower Makefield, Southampton, Richboro, Warrington, Chalfont, Perkasie, Sellersville, Quakertown | Listed on the Service Areas page and the homepage, no page of their own |
+| Southampton, Richboro, Warrington, Chalfont, Buckingham | A card on the Service Areas page (with a Call now link) and a line in the homepage's town list; no page of their own |
 
-Lower Makefield surrounds Yardley, so the homepage already covers it. The
-others are far enough from Yardley that a page is unlikely to help in the map
-results; they can get pages later if those searches turn out to matter.
+Lower Makefield surrounds Yardley, so the homepage already covers it, and the
+upper-Bucks towns (Perkasie, Sellersville, Quakertown) are no longer in the
+service area. The five towns without pages can get one later if those searches
+turn out to matter.
 
 Each page has 500–700 words of **unique** local content: the town's real
 housing stock, real landmarks and the electrical problems that come with them,

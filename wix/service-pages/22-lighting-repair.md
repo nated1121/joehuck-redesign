@@ -106,11 +106,12 @@ Already there from the duplicate. Nothing changes.
 - **H2:** Lighting Repair Around Yardley
 - Paragraph:
 
-> We fix flickering and failed lighting throughout Bristol, Morrisville and Perkasie.
+> We fix flickering and failed lighting throughout Bristol, Morrisville and Levittown.
 
 - Links in this section:
   - Link **"Bristol"** → Bristol page
   - Link **"Morrisville"** → Morrisville page
+  - Link **"Levittown"** → Levittown page
 
 ## Strip 4: Related services
 
@@ -225,6 +226,26 @@ Page ⋯ → **SEO basics → Advanced SEO → Structured data markup → Add ne
     {
      "@type": "City",
      "name": "Doylestown, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Southampton, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Richboro, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Warrington, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Chalfont, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Buckingham, PA"
     },
     {
      "@type": "AdministrativeArea",

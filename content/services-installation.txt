@@ -107,7 +107,7 @@ Want to control a light from the top and bottom of the stairs, or from both ends
 
 ## Outlet and Switch Work Around Yardley
 
-We replace outlets and switches throughout [Bensalem](@bensalem) and [Morrisville](@morrisville), and add outlets to older rooms in [Sellersville](@sellersville) that were built with only one or two.
+We replace outlets and switches throughout [Bensalem](@bensalem) and [Morrisville](@morrisville), and add outlets to older rooms in [Levittown](@levittown) homes that were built with only one or two.
 
 ## FAQ
 Q: Why do my plugs fall out of the outlet?
@@ -397,7 +397,7 @@ Horse barns and pole buildings need more than a garage: a properly sized feeder 
 
 ## Garage and Shed Wiring Around Yardley
 
-We run power to detached garages and workshops on larger lots in [Washington Crossing](@washington-crossing) and [Quakertown](@quakertown), and to backyard sheds in [Levittown](@levittown).
+We run power to detached garages and workshops on larger lots in [Washington Crossing](@washington-crossing) and [New Hope](@new-hope), and to backyard sheds in [Levittown](@levittown).
 
 ## FAQ
 Q: How deep does wiring to a shed need to be buried?

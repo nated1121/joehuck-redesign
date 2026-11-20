@@ -105,10 +105,11 @@ Already there from the duplicate. Nothing changes.
 - **H2:** Garage and Shed Wiring Around Yardley
 - Paragraph:
 
-> We run power to detached garages and workshops on larger lots in Washington Crossing and Quakertown, and to backyard sheds in Levittown.
+> We run power to detached garages and workshops on larger lots in Washington Crossing and New Hope, and to backyard sheds in Levittown.
 
 - Links in this section:
   - Link **"Washington Crossing"** → Washington Crossing page
+  - Link **"New Hope"** → New Hope page
   - Link **"Levittown"** → Levittown page
 
 ## Strip 4: Related services
@@ -220,6 +221,26 @@ Page ⋯ → **SEO basics → Advanced SEO → Structured data markup → Add ne
     {
      "@type": "City",
      "name": "Doylestown, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Southampton, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Richboro, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Warrington, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Chalfont, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Buckingham, PA"
     },
     {
      "@type": "AdministrativeArea",

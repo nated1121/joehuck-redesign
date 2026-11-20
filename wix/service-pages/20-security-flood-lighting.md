@@ -113,9 +113,10 @@ Already there from the duplicate. Nothing changes.
 - **H2:** Security Lighting Around Yardley
 - Paragraph:
 
-> We install floodlights and security lighting on driveways and yards in Quakertown and Washington Crossing, and on commercial buildings in Bensalem.
+> We install floodlights and security lighting on driveways and yards in Doylestown and Washington Crossing, and on commercial buildings in Bensalem.
 
 - Links in this section:
+  - Link **"Doylestown"** → Doylestown page
   - Link **"Washington Crossing"** → Washington Crossing page
   - Link **"Bensalem"** → Bensalem page
 
@@ -232,6 +233,26 @@ Page ⋯ → **SEO basics → Advanced SEO → Structured data markup → Add ne
     {
      "@type": "City",
      "name": "Doylestown, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Southampton, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Richboro, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Warrington, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Chalfont, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Buckingham, PA"
     },
     {
      "@type": "AdministrativeArea",

@@ -189,30 +189,28 @@ Then **4 boxes in a row** (tablet 2 × 2, mobile stacked). Each box: a 44 px Bro
 ### Strip 8. Service area (black, anchor: `area`)
 
 2 columns, 50 / 50. Mobile: stacked.
-- **Left:** Label "Service area" (Light bronze); **H2** "Your Local Bucks County Electrician." (white); paragraph (Silver): We're based in Yardley and work every week in the towns around it, from Morrisville and Newtown to Langhorne, Levittown and Bensalem, and we serve the rest of Bucks County up to Doylestown and Quakertown. Being local means shorter waits, easier scheduling and an electrician who can come back quickly if you need anything. Pick your town to see the work we do there most.
+- **Left:** Label "Service area" (Light bronze); **H2** "Your Local Bucks County Electrician." (white); paragraph (Silver): We're based in Yardley and work every week in the towns around it, from Morrisville and Newtown to Langhorne, Levittown and Bensalem. Being local means shorter waits, easier scheduling and an electrician who can come back quickly if you need anything. Pick your town to see the work we do there most.
   Then a Primary button "See all service areas" → `/service-areas/`.
 - **Right:** the town links in **3 columns** (mobile 2), white SemiBold 16 px, a faint divider under each.
-  First item "Yardley (home base)" (no link, it's this page). Then every service-area page:
+  In this order, filling each column top to bottom (Yardley isn't linked: the homepage is the Yardley page):
+  - Yardley (no page, plain text)
+  - Buckingham (no page, plain text)
   - Newtown → `/service-areas/newtown-pa/`
   - Washington Crossing → `/service-areas/washington-crossing-pa/`
   - New Hope → `/service-areas/new-hope-pa/`
-  - Langhorne → `/service-areas/langhorne-pa/`
-  - Levittown → `/service-areas/levittown-pa/`
+  - Richboro (no page, plain text)
   - Fairless Hills → `/service-areas/fairless-hills-pa/`
   - Morrisville → `/service-areas/morrisville-pa/`
   - Bristol → `/service-areas/bristol-pa/`
   - Bensalem → `/service-areas/bensalem-pa/`
   - Feasterville → `/service-areas/feasterville-pa/`
-  - Lower Makefield (no page, plain text)
   - Southampton (no page, plain text)
   - Warminster → `/service-areas/warminster-pa/`
-  - Doylestown → `/service-areas/doylestown-pa/`
-  - Richboro (no page, plain text)
   - Warrington (no page, plain text)
+  - Doylestown → `/service-areas/doylestown-pa/`
   - Chalfont (no page, plain text)
-  - Perkasie (no page, plain text)
-  - Sellersville (no page, plain text)
-  - Quakertown (no page, plain text)
+  - Langhorne → `/service-areas/langhorne-pa/`
+  - Levittown → `/service-areas/levittown-pa/`
 
 ### Strip 9. Reputation (white, anchor: `reviews`)
 
@@ -330,6 +328,26 @@ A: Yes. Besides homes, we serve small businesses across Bucks County, from light
     {
      "@type": "City",
      "name": "Doylestown, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Southampton, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Richboro, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Warrington, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Chalfont, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Buckingham, PA"
     },
     {
      "@type": "AdministrativeArea",

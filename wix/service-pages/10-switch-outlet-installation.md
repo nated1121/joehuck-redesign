@@ -111,11 +111,12 @@ Already there from the duplicate. Nothing changes.
 - **H2:** Outlet and Switch Work Around Yardley
 - Paragraph:
 
-> We replace outlets and switches throughout Bensalem and Morrisville, and add outlets to older rooms in Sellersville that were built with only one or two.
+> We replace outlets and switches throughout Bensalem and Morrisville, and add outlets to older rooms in Levittown homes that were built with only one or two.
 
 - Links in this section:
   - Link **"Bensalem"** → Bensalem page
   - Link **"Morrisville"** → Morrisville page
+  - Link **"Levittown"** → Levittown page
 
 ## Strip 4: Related services
 
@@ -226,6 +227,26 @@ Page ⋯ → **SEO basics → Advanced SEO → Structured data markup → Add ne
     {
      "@type": "City",
      "name": "Doylestown, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Southampton, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Richboro, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Warrington, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Chalfont, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Buckingham, PA"
     },
     {
      "@type": "AdministrativeArea",

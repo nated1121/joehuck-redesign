@@ -35,7 +35,7 @@ These days, most electricians are part of big conglomerates that rarely send the
 At Joe Huck, **it's always Abie and I showing up at your door**, so you always know who to expect. Plus, you get peace of mind knowing your job is being handled by a team that has done thousands just like it. With us, your home is in safe hands.
 
 #### area
-We're based in Yardley and work every week in the towns around it, from Morrisville and Newtown to Langhorne, Levittown and Bensalem, and we serve the rest of Bucks County up to Doylestown and Quakertown. Being local means shorter waits, easier scheduling and an electrician who can come back quickly if you need anything. Pick your town to see the work we do there most.
+We're based in Yardley and work every week in the towns around it, from Morrisville and Newtown to Langhorne, Levittown and Bensalem. Being local means shorter waits, easier scheduling and an electrician who can come back quickly if you need anything. Pick your town to see the work we do there most.
 
 ## FAQ
 Q: Is the estimate really free?
@@ -113,9 +113,9 @@ h1: Electrician Service Areas Around Yardley, PA
 eyebrow: Service areas
 crumb: Service Areas
 title: Electrician Service Areas Around Yardley, PA | Serving Bucks County
-desc: Joe Huck Electric serves Yardley and Bucks County, PA, from Newtown, Levittown and Bensalem to Doylestown, Warminster and Quakertown.
+desc: Joe Huck Electric serves Yardley and Bucks County, PA, from Newtown, Levittown and Bensalem to Doylestown, Warminster and Buckingham.
 ---
-We're based in Yardley and serve homes and businesses across Bucks County, from the river towns of lower Bucks to Doylestown and Quakertown. Pick your town below to see the work we do there most, or call to ask about anywhere else in the county.
+We're based in Yardley and serve homes and businesses across Bucks County, from the river towns of lower Bucks to Doylestown and Buckingham. Pick your town below to see the work we do there most, or call to ask about anywhere else in the county.
 
 === about
 h1: About Joe Huck Electric

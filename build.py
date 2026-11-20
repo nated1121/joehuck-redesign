@@ -277,6 +277,7 @@ def business_schema(site):
         },
         "areaServed": [{"@type": "City", "name": "Yardley, PA"}]
         + [{"@type": "City", "name": a["meta"]["town"] + ", PA"} for a in site.areas.values()]
+        + [{"@type": "City", "name": name + ", PA"} for name, _, _ in C.TOWNS_WITHOUT_PAGES]
         + [{"@type": "AdministrativeArea", "name": "Bucks County, PA"}],
         "sameAs": C.SAME_AS,
         "image": C.DOMAIN + HERO_PHOTO,
@@ -849,18 +850,14 @@ def build_simple(site, key, path, active=None, extra="", hero_cat=None):
 
 REGIONS = [
     ("lower", "Near Yardley", "The towns closest to our Yardley base, along the river and across lower Bucks, where we work every week."),
-    ("central", "Central Bucks", "Richboro, Warminster, Warrington, Doylestown and Chalfont. We group appointments here to keep scheduling reliable."),
-    ("upper", "Upper Bucks", "Perkasie, Sellersville and Quakertown. Call early, and we'll schedule your job with our other upper Bucks appointments."),
+    ("central", "Central Bucks", "Warminster, Doylestown, Richboro, Warrington, Chalfont and Buckingham. We group appointments here to keep scheduling reliable."),
 ]
 
 
 def town_list(site):
-    """Every service-area town in region order: slugs for towns with a page, names for the rest."""
-    out = []
-    for key, _, _ in REGIONS:
-        out += [sl for sl in site.area_order if site.areas[sl]["meta"]["region"] == key]
-        out += [name for name, reg, _ in C.TOWNS_WITHOUT_PAGES if reg == key]
-    return out
+    """The homepage's town list (C.HOME_TOWNS): page slugs for towns with a page, plain names for the rest."""
+    by_town = {site.areas[sl]["meta"]["town"]: sl for sl in site.area_order}
+    return [by_town.get(name, name) for name in C.HOME_TOWNS]
 
 
 def area_boxes(site, key):
@@ -1086,7 +1083,6 @@ def build_home(site):
         {p.link("service-areas", "See all service areas", cls="btn btn-bronze")}
       </div>
       <ul class="hp-towns">
-        <li><b>Yardley</b> <span>(home base)</span></li>
         {towns}
       </ul>
     </div>
@@ -1317,7 +1313,7 @@ Then **4 boxes in a row** (tablet 2 × 2, mobile stacked). Each box: a 44 px Bro
 - **Left:** Label "Service area" (Light bronze); **H2** "{m["area_h2"]}" (white); paragraph (Silver): {plain(sec["area"])}
   Then a Primary button "See all service areas" → `{AREA_PREFIX}`.
 - **Right:** the town links in **3 columns** (mobile 2), white SemiBold 16 px, a faint divider under each.
-  First item "Yardley (home base)" (no link, it's this page). Then every service-area page:
+  In this order, filling each column top to bottom (Yardley isn't linked: the homepage is the Yardley page):
 {towns}
 
 ### Strip 9. Reputation (white, anchor: `reviews`)

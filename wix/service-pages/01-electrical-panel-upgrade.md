@@ -135,7 +135,7 @@ text box per section below, so each is easy to space and to replace later.
 - **H2:** Panel Upgrades Around Yardley
 - Paragraph:
 
-> A lot of our panel work is in the 1950s and 1960s homes of Levittown and Feasterville, where the original services were never sized for today's appliances. We also upgrade panels in the historic homes of Doylestown, and coordinate with the borough utility on upgrades in Quakertown.
+> A lot of our panel work is in the 1950s and 1960s homes of Levittown and Feasterville, where the original services were never sized for today's appliances. We also upgrade panels in the historic homes of Doylestown.
 
 - Links in this section:
   - Link **"Levittown"** → Levittown page
@@ -271,6 +271,26 @@ Page ⋯ → **SEO basics → Advanced SEO → Structured data markup → Add ne
     {
      "@type": "City",
      "name": "Doylestown, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Southampton, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Richboro, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Warrington, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Chalfont, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Buckingham, PA"
     },
     {
      "@type": "AdministrativeArea",

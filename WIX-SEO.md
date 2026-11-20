@@ -36,7 +36,7 @@ Set these in **Page settings → SEO basics** (static pages), or in the dynamic 
 | Electrician | `/electrician-services` | Electrician Services in Yardley, PA \| Repairs & Panel Upgrades in Bucks County | General electrician services in Yardley, PA: repairs, troubleshooting, panel upgrades, fuse box and breaker replacement, rewiring and code corrections. | Electrician Services in Yardley, PA | `jobs/panel-connections.jpg` |
 | Electrical Installation Services | `/electrical-installation-services` | Electrical Installation Services in Yardley, PA \| Wiring in Bucks County | Electrical installation in Yardley, PA: outlets, switches, dedicated circuits, ceiling fans, appliances, hot tubs, basements and garages. Licensed electricians. | Electrical Installation Services in Yardley, PA | `jobs/kitchen-shirt-back.jpg` |
 | Lighting Contractor Services | `/lighting-contractor-services` | Lighting Contractor Services in Yardley, PA \| Bucks County Lighting | Lighting installation in Yardley, PA: recessed lights, chandeliers, pendants, sconces, under-cabinet, landscape and security lighting, plus lighting repair. | Lighting Contractor Services in Yardley, PA | `jobs/ryan-drill.jpg` |
-| Service Areas | `/service-areas` | Electrician Service Areas Around Yardley, PA \| Serving Bucks County | Joe Huck Electric serves Yardley and Bucks County, PA, from Newtown, Levittown and Bensalem to Doylestown, Warminster and Quakertown. | Electrician Service Areas Around Yardley, PA | `electrician-panel-yardley.jpg` |
+| Service Areas | `/service-areas` | Electrician Service Areas Around Yardley, PA \| Serving Bucks County | Joe Huck Electric serves Yardley and Bucks County, PA, from Newtown, Levittown and Bensalem to Doylestown, Warminster and Buckingham. | Electrician Service Areas Around Yardley, PA | `electrician-panel-yardley.jpg` |
 | About | `/about` | About Joe Huck Electric \| Family Electricians in Yardley, PA | Joe Huck Electric is a family-run, licensed and insured electrical contractor in Yardley, PA, doing only electrical work for Bucks County for over 40 years. | About Joe Huck Electric | `ryan-huck-electrician-ladder.jpg` |
 | Contact | `/contact` | Contact Joe Huck Electric \| Electrician in Yardley, PA \| 215-906-4634 | Contact Joe Huck Electric in Yardley, PA. Call or text 215-906-4634 or request a free written estimate online. Serving Yardley and Bucks County. | Contact Joe Huck Electric | `electrician-panel-yardley.jpg` |
 
@@ -152,7 +152,7 @@ Label (plain text): SERVICE AREA
 H2  Your Local Bucks County Electrician.
     Paragraph
     Button: See all service areas
-    Town links ×21 (plain text links)
+    Town links ×18 (plain text links)
 Label (plain text): REPUTATION
 H2  Recommended by Your Neighbors
     Paragraph
@@ -308,18 +308,14 @@ H1  Electrician Service Areas Around Yardley, PA
     Paragraph
     [Estimate form: its title is plain bold text, not a heading]
     [Why-us band: 3 items, titles are bold plain text, not headings]
-Label (plain text): 12 TOWNS
+Label (plain text): 11 TOWNS
 H2  Near Yardley
     Paragraph
-    Cards ×12 (H3 title + paragraph + link)
-Label (plain text): 5 TOWNS
+    Cards ×11 (H3 title + paragraph + link)
+Label (plain text): 6 TOWNS
 H2  Central Bucks
     Paragraph
-    Cards ×5 (H3 title + paragraph + link): Warminster, PA, Doylestown, PA, Richboro, PA, Warrington, PA, Chalfont, PA
-Label (plain text): 3 TOWNS
-H2  Upper Bucks
-    Paragraph
-    Cards ×3 (H3 title + paragraph + link): Perkasie, PA, Sellersville, PA, Quakertown, PA
+    Cards ×6 (H3 title + paragraph + link): Warminster, PA, Doylestown, PA, Richboro, PA, Warrington, PA, Chalfont, PA, Buckingham, PA
 H2  Need an Electrician You Can Trust?
     Button: Or request an estimate online
 ```

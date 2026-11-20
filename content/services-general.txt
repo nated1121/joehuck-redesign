@@ -46,7 +46,7 @@ Arc-fault (AFCI) breakers detect the kind of sparking that starts fires inside w
 
 ## Panel Upgrades Around Yardley
 
-A lot of our panel work is in the 1950s and 1960s homes of [Levittown](@levittown) and [Feasterville](@feasterville), where the original services were never sized for today's appliances. We also upgrade panels in the historic homes of [Doylestown](@doylestown), and coordinate with the borough utility on upgrades in [Quakertown](@quakertown).
+A lot of our panel work is in the 1950s and 1960s homes of [Levittown](@levittown) and [Feasterville](@feasterville), where the original services were never sized for today's appliances. We also upgrade panels in the historic homes of [Doylestown](@doylestown).
 
 ## FAQ
 Q: How long does a panel upgrade take?
@@ -142,7 +142,7 @@ Your power will be off for most of the day while we swap the equipment. We'll te
 
 ## Fuse Boxes Around Yardley
 
-We still find fuse boxes in older homes along Radcliffe Street in [Bristol](@bristol), in [Morrisville](@morrisville) twins and rowhomes, and in older borough homes in [Sellersville](@sellersville) and [Perkasie](@perkasie).
+We still find fuse boxes in older homes along Radcliffe Street in [Bristol](@bristol), in [Morrisville](@morrisville) twins and rowhomes, and in older homes in [Langhorne](@langhorne) Borough.
 
 ## FAQ
 Q: Is it safe to keep my fuse box?
@@ -202,7 +202,7 @@ Two-prong outlets, or three-prong outlets with no ground behind them, are common
 
 ## Rewiring Around Yardley
 
-We rewire historic homes in [Doylestown](@doylestown) and [New Hope](@new-hope), and older twins and singles in [Quakertown](@quakertown) and [Morrisville](@morrisville), where knob-and-tube and early cloth-insulated cable are still common.
+We rewire historic homes in [Doylestown](@doylestown) and [New Hope](@new-hope), and older twins and singles in [Bristol](@bristol) and [Morrisville](@morrisville), where knob-and-tube and early cloth-insulated cable are still common.
 
 ## FAQ
 Q: How long does it take to rewire a house?

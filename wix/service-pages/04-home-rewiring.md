@@ -111,11 +111,12 @@ Already there from the duplicate. Nothing changes.
 - **H2:** Rewiring Around Yardley
 - Paragraph:
 
-> We rewire historic homes in Doylestown and New Hope, and older twins and singles in Quakertown and Morrisville, where knob-and-tube and early cloth-insulated cable are still common.
+> We rewire historic homes in Doylestown and New Hope, and older twins and singles in Bristol and Morrisville, where knob-and-tube and early cloth-insulated cable are still common.
 
 - Links in this section:
   - Link **"Doylestown"** → Doylestown page
   - Link **"New Hope"** → New Hope page
+  - Link **"Bristol"** → Bristol page
   - Link **"Morrisville"** → Morrisville page
 
 ## Strip 4: Related services
@@ -227,6 +228,26 @@ Page ⋯ → **SEO basics → Advanced SEO → Structured data markup → Add ne
     {
      "@type": "City",
      "name": "Doylestown, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Southampton, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Richboro, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Warrington, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Chalfont, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Buckingham, PA"
     },
     {
      "@type": "AdministrativeArea",

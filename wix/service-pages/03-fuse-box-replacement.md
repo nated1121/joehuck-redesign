@@ -87,11 +87,12 @@ Already there from the duplicate. Nothing changes.
 - **H2:** Fuse Boxes Around Yardley
 - Paragraph:
 
-> We still find fuse boxes in older homes along Radcliffe Street in Bristol, in Morrisville twins and rowhomes, and in older borough homes in Sellersville and Perkasie.
+> We still find fuse boxes in older homes along Radcliffe Street in Bristol, in Morrisville twins and rowhomes, and in older homes in Langhorne Borough.
 
 - Links in this section:
   - Link **"Bristol"** → Bristol page
   - Link **"Morrisville"** → Morrisville page
+  - Link **"Langhorne"** → Langhorne page
 
 ## Strip 4: Related services
 
@@ -202,6 +203,26 @@ Page ⋯ → **SEO basics → Advanced SEO → Structured data markup → Add ne
     {
      "@type": "City",
      "name": "Doylestown, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Southampton, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Richboro, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Warrington, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Chalfont, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Buckingham, PA"
     },
     {
      "@type": "AdministrativeArea",

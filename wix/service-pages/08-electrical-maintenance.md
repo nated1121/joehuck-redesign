@@ -227,6 +227,26 @@ Page ⋯ → **SEO basics → Advanced SEO → Structured data markup → Add ne
      "name": "Doylestown, PA"
     },
     {
+     "@type": "City",
+     "name": "Southampton, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Richboro, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Warrington, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Chalfont, PA"
+    },
+    {
+     "@type": "City",
+     "name": "Buckingham, PA"
+    },
+    {
      "@type": "AdministrativeArea",
      "name": "Bucks County, PA"
     }
