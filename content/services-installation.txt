@@ -1,5 +1,56 @@
 Service pages: Electrical Installations (GBP category)
 
+=== electrical-wiring-installation
+cat: i
+name: Electrical Wiring Installation
+gbp: Electrical wiring installation
+h1: Electrical Wiring Installation in Yardley, PA
+title: Electrical Wiring Installation in Yardley, PA | Remodels in Bucks County
+desc: Electrical wiring installation in Yardley, PA for remodels, additions and new rooms. New circuits, outlets and lighting wired to code, permits included.
+blurb: New wiring for remodels, additions, attic and basement conversions: circuits, outlets, switches and lighting planned around how you'll use the space, installed to code and inspected.
+related: basement-wiring, dedicated-circuit-installation, switch-outlet-installation
+---
+Remodeling a room, adding space or opening up walls? That's the best time to get the wiring right. We install new wiring for remodels, additions and conversions around Yardley, planned around how you'll actually use the space.
+
+:::signs
+## When You Need New Wiring
+- You're remodeling a kitchen, bath or living area and the walls are open
+- You're adding a room, a sunroom or a second story
+- You're converting an attic, garage or basement to living space
+- The room needs more outlets, better lighting or its own circuits
+- Previous owners added wiring that doesn't look right
+:::
+
+## Planning the Layout
+
+Before we pull a single wire, we walk the space with you. We'll place outlets where furniture, TVs and desks will actually go, put switches at the doors you'll use, plan lighting in layers, and think about what you might add later, like a wall-mounted TV, a charging station or smart controls. Code sets minimums for outlet spacing and protection; we treat those as a starting point.
+
+## How We Install It
+
+With walls open, we run new circuits from the panel, set boxes at the right heights and install cable neatly through the framing with protection where it's required. New circuits in living areas get arc-fault protection, and outlets in kitchens, baths, laundry areas, garages and outdoors get ground-fault protection. We schedule the rough-in inspection before insulation and drywall go up, then return after the finish work to install devices and fixtures and test everything.
+
+When walls are finished, we can often fish new wiring through from the attic or basement with small access holes. For finishing a lower level or building new, our [basement wiring](@basement-wiring) page covers the details. Appliances and equipment that need their own circuit are covered under [dedicated circuit installation](@dedicated-circuit-installation).
+
+## What Affects the Cost
+
+The number of circuits, outlets and fixtures, whether walls are open or finished, and your panel's available capacity all drive the price. If your panel is full, we'll tell you up front and include a [subpanel](@electrical-subpanel-installation) or panel upgrade in the estimate as an option.
+
+## Wiring Older Walls
+
+Older homes present their own challenges: plaster and lath, fire blocking between floors and past renovations that left surprises in the walls. We plan routes around these and use the right tools to fish cable through finished walls, so you get new circuits without opening every room. Where we have to cut, we keep openings small and clean.
+
+## Wiring Installation Around Yardley
+
+We wire remodels and additions across [Newtown](@newtown) and [Doylestown](@doylestown), and attic and basement conversions in [Langhorne](@langhorne).
+
+## FAQ
+Q: When should the electrician start on a remodel?
+A: After framing and before insulation and drywall. We rough in, pass inspection, then come back for trim-out after the finish work.
+Q: Can you work with my contractor?
+A: Yes. We coordinate with general contractors and cabinet and drywall crews to keep the project on schedule.
+Q: Does new wiring need a permit?
+A: New circuits and most new wiring do. We pull the permit and schedule the inspections.
+
 === dedicated-circuit-installation
 cat: i
 name: Dedicated Circuit Installation
@@ -292,7 +343,7 @@ A: Yes. The circuit and disconnect need a permit and an inspection.
 === basement-wiring
 cat: i
 name: Basement Wiring
-gbp: Basement wiring; New construction electrical; Electrical wiring installation
+gbp: Basement wiring; New construction electrical
 h1: Basement Wiring in Yardley, PA
 title: Basement Wiring in Yardley, PA | Finished Basements in Bucks County
 desc: Basement wiring in Yardley, PA for finished basements: circuits, outlets, recessed lighting, smoke alarms, subpanels, permits and inspections.
@@ -332,7 +383,7 @@ If your basement gets damp, we'll address it in the plan. Outlets in unfinished 
 
 ## Additions, Attics and Remodels
 
-The same planning applies to any new living space: additions, attic conversions, sunrooms and major remodels. We lay out circuits, outlets, switches and lighting around how you'll use the room, coordinate with your builder, and handle the rough-in, trim-out and inspections.
+The same planning applies to any new living space: additions, attic conversions, sunrooms and major remodels. Our [electrical wiring installation](@electrical-wiring-installation) page covers how we plan and wire them, from rough-in to the final inspection.
 
 ## New Construction
 

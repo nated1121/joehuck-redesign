@@ -124,9 +124,9 @@ Already there from the duplicate. Nothing changes.
 | Card: title (H3) | Electric Car Charger Installation | |
 | Card: text | Level 2 home EV charger installation by a Tesla-certified installer. We check your panel's capacity, run the circuit to your garage or driveway, and install and test chargers for Tesla, Rivian, Ford, Kia and other brands. | |
 | Card: link | Learn more → | Electric Car Charger Installation page |
-| Card: title (H3) | Dedicated Circuit Installation | |
-| Card: text | Give appliances and equipment their own circuit so they stop tripping breakers: microwaves, refrigerators, freezers, sump pumps, space heaters, home offices, gym equipment and 240-volt tools. | |
-| Card: link | Learn more → | Dedicated Circuit Installation page |
+| Card: title (H3) | Electrical Wiring Installation | |
+| Card: text | New wiring for remodels, additions, attic and basement conversions: circuits, outlets, switches and lighting planned around how you'll use the space, installed to code and inspected. | |
+| Card: link | Learn more → | Electrical Wiring Installation page |
 | Button | See all 23 installation services | Electrical Installation Services page |
 
 ## Strip 5: How a job works

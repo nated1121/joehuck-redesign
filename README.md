@@ -1,7 +1,7 @@
 # Joe Huck Electric — Website
 
 A static site for Joe Huck Electric (Yardley, PA), built for local SEO.
-It has 41 pages: homepage, 3 category hubs, 22 service pages, 12 service-area
+It has 42 pages: homepage, 3 category hubs, 23 service pages, 12 service-area
 pages, plus Service Areas, About and Contact.
 
 - **Plan and reasoning:** [`SEO-STRUCTURE.md`](SEO-STRUCTURE.md)

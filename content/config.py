@@ -86,7 +86,6 @@ FOLDED_SERVICES = {
     "kitchen-electrical-upgrade": "dedicated-circuit-installation",
     "appliance-wiring": "dedicated-circuit-installation",
     "new-construction-electrical": "basement-wiring",
-    "electrical-wiring-installation": "basement-wiring",
     "switch-outlet-relocation": "switch-outlet-installation",
     "dimmer-switch-installation": "switch-outlet-installation",
     "three-way-switch-wiring": "switch-outlet-installation",

@@ -52,14 +52,6 @@ blurb: Complete electrical for new homes, additions and major renovations: plann
 covered: basement-wiring
 ---
 
-=== electrical-wiring-installation
-cat: i
-name: Electrical Wiring Installation
-gbp: Electrical wiring installation
-blurb: New wiring for remodels, additions, attic and basement conversions: circuits, outlets, switches and lighting planned around how you'll use the space, installed to code and inspected.
-covered: basement-wiring
----
-
 === switch-outlet-relocation
 cat: i
 name: Switch & Outlet Relocation

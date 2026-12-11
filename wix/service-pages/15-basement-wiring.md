@@ -97,8 +97,10 @@ Already there from the duplicate. Nothing changes.
 - **H2:** Additions, Attics and Remodels
 - Paragraph:
 
-> The same planning applies to any new living space: additions, attic conversions, sunrooms and major remodels. We lay out circuits, outlets, switches and lighting around how you'll use the room, coordinate with your builder, and handle the rough-in, trim-out and inspections.
+> The same planning applies to any new living space: additions, attic conversions, sunrooms and major remodels. Our electrical wiring installation page covers how we plan and wire them, from rough-in to the final inspection.
 
+- Links in this section:
+  - Link **"electrical wiring installation"** → Electrical Wiring Installation page
 
 **Section 7**
 

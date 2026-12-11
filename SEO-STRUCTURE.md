@@ -19,7 +19,7 @@ individual pages. The services hub is split into the three GBP categories.
 /                                   Homepage — targets "Electrician in Yardley, PA"
 ├── Services (menu dropdown, no page of its own)
 │   ├── /electrician-services/               "Electrician" (primary GBP category) — 8 pages
-│   ├── /electrical-installation-services/   "Electrical Installation Services" — 8 pages
+│   ├── /electrical-installation-services/   "Electrical Installation Services" — 9 pages
 │   └── /lighting-contractor-services/       "Lighting Contractor Services" — 6 pages
 ├── /service-areas/                 Areas hub, grouped by region; 12 town pages
 │   ├── Near Yardley (10):  Newtown, Washington Crossing, New Hope, Langhorne, Levittown,
@@ -30,12 +30,12 @@ individual pages. The services hub is split into the three GBP categories.
 └── /contact/                       Use as the GBP booking link (Step 3.iv)
 ```
 
-**41 indexable pages** (the playbook benchmark is 30+). The three category
+**42 indexable pages** (the playbook benchmark is 30+). The three category
 pages are the playbook's "services hub"; a central Services page above them
 would only repeat them, so the menu's Services item is a dropdown instead. Every page is listed,
 with its H1, title tag and word count, in [`PAGES.md`](PAGES.md).
 
-### Why 41 pages, not 81
+### Why 42 pages, not 81
 
 The first version had a page for every one of the 65 GBP services and all 20
 GBP towns. Many of those services are rarely searched (doorbells, attic fans,
@@ -61,7 +61,7 @@ homepage for the same search, so there isn't one.
 
 ---
 
-## 2. Service pages: 22 strong pages, every GBP service covered
+## 2. Service pages: 23 strong pages, every GBP service covered
 
 Each page covers one main service plus closely related GBP services as their
 own sections. The full mapping (folded service → page) is `FOLDED_SERVICES` in
@@ -77,7 +77,7 @@ own sections. The full mapping (folded service → page) is `FOLDED_SERVICES` in
 | GFCI Outlet Installation | Outdoor outlet installation |
 | Ceiling Fan Installation | Attic fan installation, Bathroom fixture wiring |
 | Hot Tub Electrical Hookup | Pool electrical wiring |
-| Basement Wiring | Electrical wiring installation, New construction electrical |
+| Basement Wiring | New construction electrical |
 | Shed, Garage & Barn Wiring | Barn wiring, Garage lighting installation |
 | Light Fixture Installation | Ceiling light, Chandelier, Pendant, Wall sconce, Track lighting |
 | Under-Cabinet Lighting | LED strip lighting, Accent & cove lighting |

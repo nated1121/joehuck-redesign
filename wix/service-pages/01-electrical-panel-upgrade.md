@@ -3,7 +3,7 @@
 This sheet has everything for building this page by hand in Wix: the
 settings, the layout of each strip with sizes and colours, and every word of
 copy in the order it appears. Build this page first. Every other service page
-has the same layout, so you'll duplicate this one for the other 21 (see the
+has the same layout, so you'll duplicate this one for the other 22 (see the
 last section).
 
 Open the coded preview of this page alongside: it's the visual reference.
@@ -363,7 +363,7 @@ Switch to the mobile editor and check each strip:
 - **Related cards and step boxes:** stacked one per row, 16px apart.
 - Text sizes: H1 about 32px, H2 about 26px, paragraphs 17px.
 
-## Building the other 21 service pages
+## Building the other 22 service pages
 
 1. In the Pages panel, hover over this page → ⋯ → **Duplicate**.
 2. Open that service's sheet in `wix/service-pages/` and work down it:
@@ -376,5 +376,5 @@ Switch to the mobile editor and check each strip:
 3. Preview it, check it on mobile, and move to the next one.
 
 Each duplicate takes roughly 20–30 minutes once you're used to it. If that
-sounds like too much, the CMS route in `WIX-PAGES.md` builds all 22 from one
+sounds like too much, the CMS route in `WIX-PAGES.md` builds all 23 from one
 template and a spreadsheet import instead; the content is identical.

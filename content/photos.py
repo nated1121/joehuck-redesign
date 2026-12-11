@@ -59,6 +59,7 @@ SERVICE_PHOTOS = {
     "electrical-repair-troubleshooting": "outlet-troubleshooting",
     "switch-outlet-installation": "kitchen-outlet-install",
     "dedicated-circuit-installation": "kitchen-outlet-range",
+    "electrical-wiring-installation": "kitchen-shirt-back",
     "gfci-outlet-installation": "bathroom-outlet-test",
     "hot-tub-electrical-hookup": ("pool-timer-outdoor-outlet", "40% 55%", "Testing a pool pump timer and its weatherproof outlet."),
     "recessed-lighting-installation": "recessed-light-install",

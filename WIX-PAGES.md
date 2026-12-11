@@ -9,7 +9,7 @@ button styles you set up for the homepage carry straight over.
 
 | Pages | How many | How to build them in Wix | Wix URL |
 |---|---:|---|---|
-| Service pages | 22 | **One** dynamic page fed by the `Services` CMS collection | `/services/{slug}` |
+| Service pages | 23 | **One** dynamic page fed by the `Services` CMS collection | `/services/{slug}` |
 | Service-area pages | 12 | **One** dynamic page fed by the `Service Areas` collection | `/service-areas/{slug}` |
 | Category pages: Electrician, Electrical Installation Services, Lighting Contractor Services | 3 | Normal pages (build one, duplicate it twice) | `/electrician-services`, `/electrical-installation-services`, `/lighting-contractor-services` |
 | Service Areas, About, Contact | 3 | Normal pages | `/service-areas`, `/about`, `/contact` |
@@ -28,7 +28,7 @@ service hubs, and the menu's **Services** item is a dropdown that lists them
 
 ### Prefer to build the service pages by hand?
 
-`wix/service-pages/` has a build sheet for each of the 22 service pages: page
+`wix/service-pages/` has a build sheet for each of the 23 service pages: page
 settings, every strip's layout and every word of copy, with links given by page
 name. Build the Electrical Panel Upgrade page from `01-electrical-panel-upgrade.md`
 (it has the full layout directions), then duplicate it for the rest. Hand-built
@@ -39,9 +39,9 @@ pages live at `/electrical-panel-upgrade` style addresses, so use
 
 | File | What it is |
 |---|---|
-| `wix/services.csv` | 22 rows, one per service page |
+| `wix/services.csv` | 23 rows, one per service page |
 | `wix/service-areas.csv` | 12 rows, one per town page |
-| `wix/service-list.csv` | 54 rows: every service box on the three category pages, including the 32 services without their own page |
+| `wix/service-list.csv` | 54 rows: every service box on the three category pages, including the 31 services without their own page |
 | `wix/area-list.csv` | 20 rows: every town card on the Service Areas page, including the 8 towns without their own page |
 | `wix/redirects.csv` | 301 redirects from the old site's URLs to the new pages, plus `/services` → homepage |
 

@@ -131,9 +131,9 @@ Already there from the duplicate. Nothing changes.
 | Card: title (H3) | Switch & Outlet Installation | |
 | Card: text | Add outlets where you need them and replace worn, loose, cracked or warm switches and outlets. We install USB and tamper-resistant outlets and fix the loose connections behind flickering switches. | |
 | Card: link | Learn more → | Switch & Outlet Installation page |
-| Card: title (H3) | Dedicated Circuit Installation | |
-| Card: text | Give appliances and equipment their own circuit so they stop tripping breakers: microwaves, refrigerators, freezers, sump pumps, space heaters, home offices, gym equipment and 240-volt tools. | |
-| Card: link | Learn more → | Dedicated Circuit Installation page |
+| Card: title (H3) | Electrical Wiring Installation | |
+| Card: text | New wiring for remodels, additions, attic and basement conversions: circuits, outlets, switches and lighting planned around how you'll use the space, installed to code and inspected. | |
+| Card: link | Learn more → | Electrical Wiring Installation page |
 | Button | See all 23 installation services | Electrical Installation Services page |
 
 ## Strip 5: How a job works
