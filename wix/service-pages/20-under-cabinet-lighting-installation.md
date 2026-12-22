@@ -128,15 +128,15 @@ Already there from the duplicate. Nothing changes.
 |---|---|---|
 | Label | RELATED | |
 | Heading (H2) | Related Services | |
-| Card: title (H3) | Light Fixture Installation | |
-| Card: text | Ceiling lights, chandeliers, pendants, wall sconces and track lighting, installed level, at the right height and on a box rated for the weight. We add new boxes and switches where there's no fixture today. | |
-| Card: link | Learn more → | Light Fixture Installation page |
-| Card: title (H3) | Dedicated Circuit Installation | |
-| Card: text | Give appliances and equipment their own circuit so they stop tripping breakers: microwaves, refrigerators, freezers, sump pumps, space heaters, home offices, gym equipment and 240-volt tools. | |
-| Card: link | Learn more → | Dedicated Circuit Installation page |
 | Card: title (H3) | Recessed Lighting Installation | |
 | Card: text | Recessed LED lighting for kitchens, living rooms, basements and baths, laid out for even light without dark spots or glare, on dimmers, and installed in finished ceilings with minimal patching. | |
 | Card: link | Learn more → | Recessed Lighting Installation page |
+| Card: title (H3) | Light Fixture Installation | |
+| Card: text | Ceiling lights, chandeliers, pendants, wall sconces and track lighting, installed level, at the right height and on a box rated for the weight. We add new boxes and switches where there's no fixture today. | |
+| Card: link | Learn more → | Light Fixture Installation page |
+| Card: title (H3) | Lighting Repair | |
+| Card: text | Fix lights that flicker, buzz or won't turn on, replace failed ballasts and drivers, change bulbs in hard-to-reach fixtures, and repair outdoor and landscape lighting. | |
+| Card: link | Learn more → | Lighting Repair page |
 | Button | See all 17 lighting services | Lighting Contractor Services page |
 
 ## Strip 5: How a job works

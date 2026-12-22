@@ -117,15 +117,15 @@ Already there from the duplicate. Nothing changes.
 |---|---|---|
 | Label | RELATED | |
 | Heading (H2) | Related Services | |
-| Card: title (H3) | GFCI Outlet Installation | |
-| Card: text | Ground-fault (GFCI) protection for kitchens, bathrooms, laundry areas, garages, basements and outdoor outlets. We install GFCI outlets and breakers where code requires and fix GFCIs that won't reset. | |
-| Card: link | Learn more → | GFCI Outlet Installation page |
 | Card: title (H3) | Security & Flood Light Installation | |
 | Card: text | LED floodlights and security lighting for driveways, yards, entrances and commercial lots, with motion sensors, dusk-to-dawn control and aiming that lights your property without blinding the neighbors. | |
 | Card: link | Learn more → | Security & Flood Light Installation page |
-| Card: title (H3) | Hot Tub Electrical Hookup | |
-| Card: text | Complete hot tub and swim spa wiring: a 240-volt circuit sized to the tub, a GFCI-protected disconnect at the required distance, bonding, the permit and the inspection. | |
-| Card: link | Learn more → | Hot Tub Electrical Hookup page |
+| Card: title (H3) | Lighting Repair | |
+| Card: text | Fix lights that flicker, buzz or won't turn on, replace failed ballasts and drivers, change bulbs in hard-to-reach fixtures, and repair outdoor and landscape lighting. | |
+| Card: link | Learn more → | Lighting Repair page |
+| Card: title (H3) | Recessed Lighting Installation | |
+| Card: text | Recessed LED lighting for kitchens, living rooms, basements and baths, laid out for even light without dark spots or glare, on dimmers, and installed in finished ceilings with minimal patching. | |
+| Card: link | Learn more → | Recessed Lighting Installation page |
 | Button | See all 17 lighting services | Lighting Contractor Services page |
 
 ## Strip 5: How a job works

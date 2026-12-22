@@ -118,9 +118,9 @@ Already there from the duplicate. Nothing changes.
 | Card: title (H3) | Recessed Lighting Installation | |
 | Card: text | Recessed LED lighting for kitchens, living rooms, basements and baths, laid out for even light without dark spots or glare, on dimmers, and installed in finished ceilings with minimal patching. | |
 | Card: link | Learn more → | Recessed Lighting Installation page |
-| Card: title (H3) | Ceiling Fan Installation | |
-| Card: text | Ceiling fans installed securely on fan-rated boxes, whether you're replacing a light fixture or adding a fan to a room with no ceiling wiring. Separate fan and light control, remotes and high-ceiling downrods. | |
-| Card: link | Learn more → | Ceiling Fan Installation page |
+| Card: title (H3) | Under Cabinet Lighting Installation | |
+| Card: text | Hardwired LED under-cabinet lighting on a wall switch or dimmer, with the wiring and drivers hidden, so your counters are evenly lit without cords or dark spots. | |
+| Card: link | Learn more → | Under Cabinet Lighting Installation page |
 | Card: title (H3) | Lighting Repair | |
 | Card: text | Fix lights that flicker, buzz or won't turn on, replace failed ballasts and drivers, change bulbs in hard-to-reach fixtures, and repair outdoor and landscape lighting. | |
 | Card: link | Learn more → | Lighting Repair page |

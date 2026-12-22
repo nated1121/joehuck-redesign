@@ -129,12 +129,12 @@ Already there from the duplicate. Nothing changes.
 | Card: title (H3) | Landscape & Low-Voltage Lighting Installation | |
 | Card: text | Low-voltage LED landscape lighting for paths, driveways, trees, steps, patios and the front of the house, with properly sized transformers, buried cable and timers or astronomical clocks. | |
 | Card: link | Learn more → | Landscape & Low-Voltage Lighting Installation page |
-| Card: title (H3) | GFCI Outlet Installation | |
-| Card: text | Ground-fault (GFCI) protection for kitchens, bathrooms, laundry areas, garages, basements and outdoor outlets. We install GFCI outlets and breakers where code requires and fix GFCIs that won't reset. | |
-| Card: link | Learn more → | GFCI Outlet Installation page |
-| Card: title (H3) | Recessed Lighting Installation | |
-| Card: text | Recessed LED lighting for kitchens, living rooms, basements and baths, laid out for even light without dark spots or glare, on dimmers, and installed in finished ceilings with minimal patching. | |
-| Card: link | Learn more → | Recessed Lighting Installation page |
+| Card: title (H3) | Lighting Repair | |
+| Card: text | Fix lights that flicker, buzz or won't turn on, replace failed ballasts and drivers, change bulbs in hard-to-reach fixtures, and repair outdoor and landscape lighting. | |
+| Card: link | Learn more → | Lighting Repair page |
+| Card: title (H3) | Light Fixture Installation | |
+| Card: text | Ceiling lights, chandeliers, pendants, wall sconces and track lighting, installed level, at the right height and on a box rated for the weight. We add new boxes and switches where there's no fixture today. | |
+| Card: link | Learn more → | Light Fixture Installation page |
 | Button | See all 17 lighting services | Lighting Contractor Services page |
 
 ## Strip 5: How a job works

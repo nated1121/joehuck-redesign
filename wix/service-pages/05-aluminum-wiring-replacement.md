@@ -109,12 +109,12 @@ Already there from the duplicate. Nothing changes.
 | Card: title (H3) | Home Rewiring | |
 | Card: text | Replace knob-and-tube, cloth-insulated or ungrounded wiring in older homes, room by room or all at once. We fish new cable through existing walls wherever we can, so you get new wiring with as little patching as possible. | |
 | Card: link | Learn more → | Home Rewiring page |
-| Card: title (H3) | Switch & Outlet Installation | |
-| Card: text | Add outlets where you need them and replace worn, loose, cracked or warm switches and outlets. We install USB and tamper-resistant outlets and fix the loose connections behind flickering switches. | |
-| Card: link | Learn more → | Switch & Outlet Installation page |
 | Card: title (H3) | Electrical Inspections & Maintenance | |
 | Card: text | A thorough check of your home's electrical system: panel inspection, tightening connections, testing GFCI and AFCI protection, smoke and CO alarms, and a written list of anything that needs attention. | |
 | Card: link | Learn more → | Electrical Inspections & Maintenance page |
+| Card: title (H3) | Electrical Repair & Troubleshooting | |
+| Card: text | Dead outlets, tripping breakers, flickering lights, buzzing switches and half-working circuits, tracked down methodically and fixed properly. We find the cause instead of guessing, and explain what we found. | |
+| Card: link | Learn more → | Electrical Repair & Troubleshooting page |
 | Button | See all 14 electrician services | Electrician page |
 
 ## Strip 5: How a job works

@@ -111,15 +111,15 @@ Already there from the duplicate. Nothing changes.
 |---|---|---|
 | Label | RELATED | |
 | Heading (H2) | Related Services | |
-| Card: title (H3) | Electrical Inspections & Maintenance | |
-| Card: text | A thorough check of your home's electrical system: panel inspection, tightening connections, testing GFCI and AFCI protection, smoke and CO alarms, and a written list of anything that needs attention. | |
-| Card: link | Learn more → | Electrical Inspections & Maintenance page |
-| Card: title (H3) | Ceiling Fan Installation | |
-| Card: text | Ceiling fans installed securely on fan-rated boxes, whether you're replacing a light fixture or adding a fan to a room with no ceiling wiring. Separate fan and light control, remotes and high-ceiling downrods. | |
-| Card: link | Learn more → | Ceiling Fan Installation page |
-| Card: title (H3) | Electrical Wiring Installation | |
-| Card: text | New wiring for remodels, additions, attic and basement conversions: circuits, outlets, switches and lighting planned around how you'll use the space, installed to code and inspected. | |
-| Card: link | Learn more → | Electrical Wiring Installation page |
+| Card: title (H3) | Switch & Outlet Installation | |
+| Card: text | Add outlets where you need them and replace worn, loose, cracked or warm switches and outlets. We install USB and tamper-resistant outlets and fix the loose connections behind flickering switches. | |
+| Card: link | Learn more → | Switch & Outlet Installation page |
+| Card: title (H3) | Hot Tub Electrical Hookup | |
+| Card: text | Complete hot tub and swim spa wiring: a 240-volt circuit sized to the tub, a GFCI-protected disconnect at the required distance, bonding, the permit and the inspection. | |
+| Card: link | Learn more → | Hot Tub Electrical Hookup page |
+| Card: title (H3) | Shed, Garage & Barn Wiring | |
+| Card: text | Power for detached garages, sheds and workshops: underground feeders, subpanels, lighting, outlets, 240-volt tool circuits and EV charger circuits, permitted and inspected. | |
+| Card: link | Learn more → | Shed, Garage & Barn Wiring page |
 | Button | See all 23 installation services | Electrical Installation Services page |
 
 ## Strip 5: How a job works

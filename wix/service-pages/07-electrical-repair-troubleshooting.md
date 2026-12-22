@@ -109,15 +109,15 @@ Already there from the duplicate. Nothing changes.
 |---|---|---|
 | Label | RELATED | |
 | Heading (H2) | Related Services | |
+| Card: title (H3) | Electrical Inspections & Maintenance | |
+| Card: text | A thorough check of your home's electrical system: panel inspection, tightening connections, testing GFCI and AFCI protection, smoke and CO alarms, and a written list of anything that needs attention. | |
+| Card: link | Learn more → | Electrical Inspections & Maintenance page |
+| Card: title (H3) | Home Rewiring | |
+| Card: text | Replace knob-and-tube, cloth-insulated or ungrounded wiring in older homes, room by room or all at once. We fish new cable through existing walls wherever we can, so you get new wiring with as little patching as possible. | |
+| Card: link | Learn more → | Home Rewiring page |
 | Card: title (H3) | Electrical Panel Upgrade | |
 | Card: text | Replace an outdated or overloaded electrical panel with a modern 200-amp service. We handle the permit, the PECO disconnect and reconnect, the inspection, and label every circuit when we're done. | |
 | Card: link | Learn more → | Electrical Panel Upgrade page |
-| Card: title (H3) | Lighting Repair | |
-| Card: text | Fix lights that flicker, buzz or won't turn on, replace failed ballasts and drivers, change bulbs in hard-to-reach fixtures, and repair outdoor and landscape lighting. | |
-| Card: link | Learn more → | Lighting Repair page |
-| Card: title (H3) | Switch & Outlet Installation | |
-| Card: text | Add outlets where you need them and replace worn, loose, cracked or warm switches and outlets. We install USB and tamper-resistant outlets and fix the loose connections behind flickering switches. | |
-| Card: link | Learn more → | Switch & Outlet Installation page |
 | Button | See all 14 electrician services | Electrician page |
 
 ## Strip 5: How a job works

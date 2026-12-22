@@ -100,12 +100,12 @@ Already there from the duplicate. Nothing changes.
 | Card: title (H3) | Electrical Panel Upgrade | |
 | Card: text | Replace an outdated or overloaded electrical panel with a modern 200-amp service. We handle the permit, the PECO disconnect and reconnect, the inspection, and label every circuit when we're done. | |
 | Card: link | Learn more → | Electrical Panel Upgrade page |
-| Card: title (H3) | Shed, Garage & Barn Wiring | |
-| Card: text | Power for detached garages, sheds and workshops: underground feeders, subpanels, lighting, outlets, 240-volt tool circuits and EV charger circuits, permitted and inspected. | |
-| Card: link | Learn more → | Shed, Garage & Barn Wiring page |
-| Card: title (H3) | Basement Wiring | |
-| Card: text | Complete electrical for finished basements: circuits, outlets, recessed lighting, AFCI and GFCI protection, smoke alarms, sump pump circuits and a subpanel if your main panel is full. | |
-| Card: link | Learn more → | Basement Wiring page |
+| Card: title (H3) | Fuse Box Replacement | |
+| Card: text | Replace an old fuse box with a modern circuit breaker panel, or get a blown fuse changed safely. We make sure every fuse is the right size for its wire and upgrade the service when it's due. | |
+| Card: link | Learn more → | Fuse Box Replacement page |
+| Card: title (H3) | Whole House Surge Protection | |
+| Card: text | A surge protector installed at your electrical panel protects everything in the house, from the furnace and fridge to TVs and computers, against surges from lightning, the utility and your own large appliances. | |
+| Card: link | Learn more → | Whole House Surge Protection page |
 | Button | See all 14 electrician services | Electrician page |
 
 ## Strip 5: How a job works

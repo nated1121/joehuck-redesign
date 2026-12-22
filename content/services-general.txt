@@ -64,7 +64,7 @@ h1: Electrical Subpanel Installation in Yardley, PA
 title: Electrical Subpanel Installation in Yardley, PA | Subpanels in Bucks County
 desc: Subpanel installation in Yardley, PA for garages, basements, additions and workshops. Load calculations, permits and clean installs by licensed electricians.
 blurb: Add circuits where you need them with a subpanel for a garage, basement, addition or workshop. We check your service capacity first, size the feeder properly and handle the permit and inspection.
-related: electrical-panel-upgrade, shed-garage-wiring, basement-wiring
+related: electrical-panel-upgrade, fuse-box-replacement, whole-house-surge-protection
 ---
 A subpanel gives you room for new circuits without replacing your main panel. It's the right fix when your service has enough capacity but the panel is out of space, or when a garage, basement or addition needs its own set of breakers close to where the power is used.
 
@@ -220,7 +220,7 @@ h1: Aluminum Wiring Replacement in Yardley, PA
 title: Aluminum Wiring Replacement in Yardley, PA | AlumiConn Repair in Bucks County
 desc: Aluminum wiring repair and replacement in Yardley, PA. Safe copper pigtail repairs or full rewiring for 1960s–70s homes. Licensed, insured electricians.
 blurb: Homes wired with single-strand aluminum in the 1960s and 70s can overheat at outlets and switches. We make every connection safe with approved copper pigtail connectors, or replace the aluminum wiring entirely.
-related: home-rewiring, switch-outlet-installation, electrical-code-corrections
+related: home-rewiring, electrical-maintenance, electrical-repair-troubleshooting
 ---
 Some homes built in the mid-1960s to mid-1970s were wired with single-strand aluminum branch circuits. The wire itself isn't the problem; the connections are. Aluminum expands, contracts and oxidizes at outlets and switches, which can make them overheat. We repair and replace aluminum wiring in Yardley-area homes with methods the industry recognizes as safe.
 
@@ -323,7 +323,7 @@ h1: Electrical Repair & Troubleshooting in Yardley, PA
 title: Electrical Repair & Troubleshooting in Yardley, PA | Bucks County Electrician
 desc: Electrical repair and troubleshooting in Yardley, PA. Dead outlets, tripping breakers, flickering lights and buzzing switches found and fixed.
 blurb: Dead outlets, tripping breakers, flickering lights, buzzing switches and half-working circuits, tracked down methodically and fixed properly. We find the cause instead of guessing, and explain what we found.
-related: circuit-breaker-replacement, lighting-repair, switch-outlet-installation
+related: electrical-maintenance, home-rewiring, electrical-panel-upgrade
 ---
 When part of your house loses power, a breaker won't stay on, or the lights flicker for no clear reason, you need someone who finds the cause, not someone who starts replacing parts. We troubleshoot and repair electrical problems in Yardley-area homes and small businesses every day.
 

@@ -665,6 +665,24 @@ HUB_FEATURED = {
 }
 
 
+def related_for(site, slug):
+    """The 3 Related Services cards for a service page: always from the page's own category.
+    Picks come from the page's "related" field, topped up from the same category if needed."""
+    m = site.services[slug]["meta"]
+
+    def same_cat(r):
+        return r in site.services and site.services[r]["meta"]["cat"] == m["cat"] and r != slug
+
+    rel = []
+    for r in (site.canonical(x.strip()) for x in m["related"].split(",")):
+        if same_cat(r) and r not in rel:
+            rel.append(r)
+        elif r in site.services and r != slug and site.services[r]["meta"]["cat"] != m["cat"]:
+            WARNINGS.append(f"{site.services[slug]['path']}: related service '{r}' is in another category (skipped)")
+    rel += [x for x in site.svc_order if same_cat(x) and x not in rel][:max(0, 3 - len(rel))]
+    return rel[:3]
+
+
 def build_service(site, s):
     m = s["meta"]
     cat = C.CATEGORIES[m["cat"]]
@@ -674,12 +692,7 @@ def build_service(site, s):
     lede = p.inline(intro)
     prose = p.md(rest)
     inline = {r for _, r in p.links}
-    rel = []
-    for r in (site.canonical(x.strip()) for x in m["related"].split(",")):
-        if r in site.services and r != s["slug"] and r not in rel:
-            rel.append(r)
-    if len(rel) < 3:  # top up from the same category
-        rel += [x for x in site.svc_order if site.services[x]["meta"]["cat"] == m["cat"] and x != s["slug"] and x not in rel][:3 - len(rel)]
+    rel = related_for(site, s["slug"])
     n_cat = len(site.cat_boxes(m["cat"]))
     crumbs = [("Home", "/"), (cat["name"], f"/{cat['slug']}/"), (m["name"], s["path"])]
     faq_html = faq_section(p, faqs)
@@ -1408,11 +1421,7 @@ def wix_export(site):
         main_md, faqs = split_faq(sv["body"])
         intro, _, rest = main_md.partition("\n\n")
         signs_title, signs, body = split_signs(rest)
-        rel = []
-        for r in (site.canonical(x.strip()) for x in m["related"].split(",")):
-            if r in site.services and r != slug and r not in rel:
-                rel.append(r)
-        rel += [x for x in site.svc_order if site.services[x]["meta"]["cat"] == m["cat"] and x != slug and x not in rel][:max(0, 3 - len(rel))]
+        rel = related_for(site, slug)
         photo = PH.SERVICE_PHOTOS.get(slug)
         photo_name = (photo[0] if isinstance(photo, tuple) else photo) if photo else ""
         row = {
@@ -1788,14 +1797,6 @@ title is an H2, and nothing in the header or footer is a heading.
 # (wix/service-pages/*.md). Links are given by page name, so the sheets work
 # whichever address scheme the pages end up with.
 # ----------------------------------------------------------------------------
-def related_for(site, slug):
-    m = site.services[slug]["meta"]
-    rel = []
-    for r in (site.canonical(x.strip()) for x in m["related"].split(",")):
-        if r in site.services and r != slug and r not in rel:
-            rel.append(r)
-    rel += [x for x in site.svc_order if site.services[x]["meta"]["cat"] == m["cat"] and x != slug and x not in rel][:max(0, 3 - len(rel))]
-    return rel[:3]
 
 
 def page_label(site, ref):

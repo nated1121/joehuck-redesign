@@ -125,15 +125,15 @@ Already there from the duplicate. Nothing changes.
 |---|---|---|
 | Label | RELATED | |
 | Heading (H2) | Related Services | |
-| Card: title (H3) | Light Fixture Installation | |
-| Card: text | Ceiling lights, chandeliers, pendants, wall sconces and track lighting, installed level, at the right height and on a box rated for the weight. We add new boxes and switches where there's no fixture today. | |
-| Card: link | Learn more → | Light Fixture Installation page |
 | Card: title (H3) | Switch & Outlet Installation | |
 | Card: text | Add outlets where you need them and replace worn, loose, cracked or warm switches and outlets. We install USB and tamper-resistant outlets and fix the loose connections behind flickering switches. | |
 | Card: link | Learn more → | Switch & Outlet Installation page |
 | Card: title (H3) | Electrical Wiring Installation | |
 | Card: text | New wiring for remodels, additions, attic and basement conversions: circuits, outlets, switches and lighting planned around how you'll use the space, installed to code and inspected. | |
 | Card: link | Learn more → | Electrical Wiring Installation page |
+| Card: title (H3) | Basement Wiring | |
+| Card: text | Complete electrical for finished basements: circuits, outlets, recessed lighting, AFCI and GFCI protection, smoke alarms, sump pump circuits and a subpanel if your main panel is full. | |
+| Card: link | Learn more → | Basement Wiring page |
 | Button | See all 23 installation services | Electrical Installation Services page |
 
 ## Strip 5: How a job works

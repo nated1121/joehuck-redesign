@@ -106,15 +106,15 @@ Already there from the duplicate. Nothing changes.
 |---|---|---|
 | Label | RELATED | |
 | Heading (H2) | Related Services | |
-| Card: title (H3) | Electrical Panel Upgrade | |
-| Card: text | Replace an outdated or overloaded electrical panel with a modern 200-amp service. We handle the permit, the PECO disconnect and reconnect, the inspection, and label every circuit when we're done. | |
-| Card: link | Learn more → | Electrical Panel Upgrade page |
 | Card: title (H3) | Dedicated Circuit Installation | |
 | Card: text | Give appliances and equipment their own circuit so they stop tripping breakers: microwaves, refrigerators, freezers, sump pumps, space heaters, home offices, gym equipment and 240-volt tools. | |
 | Card: link | Learn more → | Dedicated Circuit Installation page |
 | Card: title (H3) | Shed, Garage & Barn Wiring | |
 | Card: text | Power for detached garages, sheds and workshops: underground feeders, subpanels, lighting, outlets, 240-volt tool circuits and EV charger circuits, permitted and inspected. | |
 | Card: link | Learn more → | Shed, Garage & Barn Wiring page |
+| Card: title (H3) | Electrical Wiring Installation | |
+| Card: text | New wiring for remodels, additions, attic and basement conversions: circuits, outlets, switches and lighting planned around how you'll use the space, installed to code and inspected. | |
+| Card: link | Learn more → | Electrical Wiring Installation page |
 | Button | See all 23 installation services | Electrical Installation Services page |
 
 ## Strip 5: How a job works

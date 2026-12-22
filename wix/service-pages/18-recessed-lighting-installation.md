@@ -109,15 +109,15 @@ Already there from the duplicate. Nothing changes.
 |---|---|---|
 | Label | RELATED | |
 | Heading (H2) | Related Services | |
-| Card: title (H3) | Switch & Outlet Installation | |
-| Card: text | Add outlets where you need them and replace worn, loose, cracked or warm switches and outlets. We install USB and tamper-resistant outlets and fix the loose connections behind flickering switches. | |
-| Card: link | Learn more → | Switch & Outlet Installation page |
-| Card: title (H3) | Lighting Repair | |
-| Card: text | Fix lights that flicker, buzz or won't turn on, replace failed ballasts and drivers, change bulbs in hard-to-reach fixtures, and repair outdoor and landscape lighting. | |
-| Card: link | Learn more → | Lighting Repair page |
 | Card: title (H3) | Light Fixture Installation | |
 | Card: text | Ceiling lights, chandeliers, pendants, wall sconces and track lighting, installed level, at the right height and on a box rated for the weight. We add new boxes and switches where there's no fixture today. | |
 | Card: link | Learn more → | Light Fixture Installation page |
+| Card: title (H3) | Under Cabinet Lighting Installation | |
+| Card: text | Hardwired LED under-cabinet lighting on a wall switch or dimmer, with the wiring and drivers hidden, so your counters are evenly lit without cords or dark spots. | |
+| Card: link | Learn more → | Under Cabinet Lighting Installation page |
+| Card: title (H3) | Lighting Repair | |
+| Card: text | Fix lights that flicker, buzz or won't turn on, replace failed ballasts and drivers, change bulbs in hard-to-reach fixtures, and repair outdoor and landscape lighting. | |
+| Card: link | Learn more → | Lighting Repair page |
 | Button | See all 17 lighting services | Lighting Contractor Services page |
 
 ## Strip 5: How a job works

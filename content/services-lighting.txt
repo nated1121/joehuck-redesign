@@ -9,7 +9,7 @@ h1: Recessed Lighting Installation in Yardley, PA
 title: Recessed Lighting Installation in Yardley, PA | Can Lights in Bucks County
 desc: Recessed lighting installation in Yardley, PA. Slim LED wafer and can lights for kitchens, living rooms and basements, laid out evenly and on dimmers.
 blurb: Recessed LED lighting for kitchens, living rooms, basements and baths, laid out for even light without dark spots or glare, on dimmers, and installed in finished ceilings with minimal patching.
-related: dimmer-switch-installation, led-lighting-retrofits, ceiling-light-installation
+related: light-fixture-installation, under-cabinet-lighting-installation, lighting-repair
 ---
 Recessed lighting is the most requested lighting upgrade we do in Yardley. Done well, it makes a room look bigger, brighter and cleaner. Done badly, it looks like a runway. We plan the layout, pick the right fixtures and install them cleanly in finished ceilings.
 
@@ -62,7 +62,7 @@ h1: Light Fixture Installation in Yardley, PA
 title: Light Fixture Installation in Yardley, PA | Chandeliers, Pendants & Sconces
 desc: Light fixture installation in Yardley, PA: ceiling lights, chandeliers, pendants, wall sconces and track lighting, safely supported and wired. Free estimates.
 blurb: Ceiling lights, chandeliers, pendants, wall sconces and track lighting, installed level, at the right height and on a box rated for the weight. We add new boxes and switches where there's no fixture today.
-related: recessed-lighting-installation, ceiling-fan-installation, lighting-repair
+related: recessed-lighting-installation, under-cabinet-lighting-installation, lighting-repair
 ---
 A new light fixture is one of the fastest ways to change how a room looks. We install every kind of fixture in Yardley-area homes, from a simple flush mount to a two-story foyer chandelier, and we make sure the box, the support and the wiring behind it are right.
 
@@ -119,7 +119,7 @@ h1: Under Cabinet Lighting Installation in Yardley, PA
 title: Under Cabinet Lighting Installation in Yardley, PA | Bucks County Kitchens
 desc: Under cabinet lighting installation in Yardley, PA. Hardwired LED light bars and strips on a wall switch, hidden wiring and drivers. Licensed electricians.
 blurb: Hardwired LED under-cabinet lighting on a wall switch or dimmer, with the wiring and drivers hidden, so your counters are evenly lit without cords or dark spots.
-related: led-strip-lighting-installation, pendant-lighting-installation, kitchen-electrical-upgrade
+related: recessed-lighting-installation, light-fixture-installation, lighting-repair
 ---
 Overhead lights leave shadows on your counters, right where you're working. Under-cabinet lighting fixes that and makes the whole kitchen look finished. We install hardwired LED under-cabinet lighting in Yardley-area kitchens, on a wall switch, with no cords showing.
 
@@ -182,7 +182,7 @@ h1: Security & Flood Light Installation in Yardley, PA
 title: Security & Flood Light Installation in Yardley, PA | Floodlights, Bucks County
 desc: Security lighting and flood light installation in Yardley, PA. LED floodlights with motion and dusk-to-dawn control for driveways, yards and businesses.
 blurb: LED floodlights and security lighting for driveways, yards, entrances and commercial lots, with motion sensors, dusk-to-dawn control and aiming that lights your property without blinding the neighbors.
-related: motion-sensor-lighting, landscape-lighting-installation, outdoor-outlet-installation
+related: landscape-lighting-installation, lighting-repair, light-fixture-installation
 ---
 A well-lit property is safer and less inviting to trouble. We install LED flood and security lighting around Yardley-area homes and businesses, with smart controls and careful aiming, so your property is lit without glaring into the neighbors' windows.
 
@@ -245,7 +245,7 @@ h1: Landscape Lighting Installation in Yardley, PA
 title: Landscape Lighting Installation in Yardley, PA | Outdoor Lighting, Bucks County
 desc: Landscape and low-voltage lighting installation in Yardley, PA. LED path lights, uplights, patio and step lighting with transformers and timers.
 blurb: Low-voltage LED landscape lighting for paths, driveways, trees, steps, patios and the front of the house, with properly sized transformers, buried cable and timers or astronomical clocks.
-related: outdoor-outlet-installation, security-flood-lighting, pool-electrical-wiring
+related: security-flood-lighting, lighting-repair, recessed-lighting-installation
 ---
 Landscape lighting makes a home look inviting after dark and makes paths and steps safer. We design and install low-voltage LED landscape lighting around Yardley-area homes, from a few path lights to the whole property.
 
@@ -302,7 +302,7 @@ h1: Lighting Repair in Yardley, PA
 title: Lighting Repair in Yardley, PA | Flickering Light Repair in Bucks County
 desc: Lighting repair in Yardley, PA. Fix flickering or dead lights, buzzing fixtures, failed ballasts, hard-to-reach bulbs and outdoor lights. Licensed electricians.
 blurb: Fix lights that flicker, buzz or won't turn on, replace failed ballasts and drivers, change bulbs in hard-to-reach fixtures, and repair outdoor and landscape lighting.
-related: electrical-repair-troubleshooting, led-lighting-retrofits, dimmer-switch-installation
+related: light-fixture-installation, recessed-lighting-installation, security-flood-lighting
 ---
 Lights that flicker, buzz or just stop working are among the most common calls we get. Sometimes it's a bulb; often it's a dimmer, a loose connection or a failing ballast. We repair lighting in Yardley-area homes and businesses and find the real cause.
 

@@ -59,7 +59,7 @@ h1: Dedicated Circuit Installation in Yardley, PA
 title: Dedicated Circuit Installation in Yardley, PA | New Circuits in Bucks County
 desc: Dedicated circuit installation in Yardley, PA for appliances, space heaters, home offices, freezers, sump pumps and equipment. 120V and 240V circuits.
 blurb: Give appliances and equipment their own circuit so they stop tripping breakers: microwaves, refrigerators, freezers, sump pumps, space heaters, home offices, gym equipment and 240-volt tools.
-related: appliance-wiring, electrical-panel-upgrade, ev-charger-installation
+related: electrical-wiring-installation, ev-charger-installation, switch-outlet-installation
 ---
 If a breaker trips every time the microwave, space heater or treadmill runs with something else, that appliance probably needs a circuit of its own. We install dedicated circuits in Yardley homes and businesses so each load gets the power it needs without taking down the rest of the room.
 
@@ -176,7 +176,7 @@ h1: GFCI Outlet Installation in Yardley, PA
 title: GFCI Outlet Installation in Yardley, PA | GFCI Outlets in Bucks County
 desc: GFCI outlet installation in Yardley, PA for kitchens, bathrooms, garages, basements, laundry and outdoors. Code corrections and GFCI troubleshooting.
 blurb: Ground-fault (GFCI) protection for kitchens, bathrooms, laundry areas, garages, basements and outdoor outlets. We install GFCI outlets and breakers where code requires and fix GFCIs that won't reset.
-related: outdoor-outlet-installation, electrical-code-corrections, bathroom-fixture-wiring
+related: switch-outlet-installation, hot-tub-electrical-hookup, shed-garage-wiring
 ---
 A GFCI outlet shuts off power in a fraction of a second when it senses electricity taking a path it shouldn't, such as through a person standing near water. It's one of the most effective shock-prevention devices ever made, and one of the most common items on Yardley home inspection reports.
 
@@ -230,7 +230,7 @@ h1: Ceiling Fan Installation in Yardley, PA
 title: Ceiling Fan Installation in Yardley, PA | Fan Installers in Bucks County
 desc: Ceiling fan installation in Yardley, PA. Replace a light with a fan, add fans to rooms with no fixture, fan-rated boxes, separate fan and light control.
 blurb: Ceiling fans installed securely on fan-rated boxes, whether you're replacing a light fixture or adding a fan to a room with no ceiling wiring. Separate fan and light control, remotes and high-ceiling downrods.
-related: ceiling-light-installation, attic-fan-installation, three-way-switch-wiring
+related: switch-outlet-installation, electrical-wiring-installation, basement-wiring
 ---
 A ceiling fan makes a room more comfortable in summer and helps move warm air in winter. We install ceiling fans across Yardley, from simple fixture swaps to fans in rooms that were built with no ceiling wiring at all.
 
@@ -291,7 +291,7 @@ h1: Hot Tub Electrical Hookup in Yardley, PA
 title: Hot Tub Electrical Hookup in Yardley, PA | Spa Wiring in Bucks County
 desc: Hot tub and spa electrical hookup in Yardley, PA. 240V circuit, GFCI disconnect, bonding, permits and inspection by licensed electricians. Free estimates.
 blurb: Complete hot tub and swim spa wiring: a 240-volt circuit sized to the tub, a GFCI-protected disconnect at the required distance, bonding, the permit and the inspection.
-related: pool-electrical-wiring, electrical-panel-upgrade, outdoor-outlet-installation
+related: gfci-outlet-installation, dedicated-circuit-installation, shed-garage-wiring
 ---
 A hot tub needs a dedicated 240-volt circuit, a GFCI-protected disconnect in the right place, and proper bonding. We wire hot tubs and swim spas for Yardley-area homeowners, from the panel to the final inspection, so your tub is ready to fill on delivery day.
 
@@ -348,7 +348,7 @@ h1: Basement Wiring in Yardley, PA
 title: Basement Wiring in Yardley, PA | Finished Basements in Bucks County
 desc: Basement wiring in Yardley, PA for finished basements: circuits, outlets, recessed lighting, smoke alarms, subpanels, permits and inspections.
 blurb: Complete electrical for finished basements: circuits, outlets, recessed lighting, AFCI and GFCI protection, smoke alarms, sump pump circuits and a subpanel if your main panel is full.
-related: electrical-subpanel-installation, recessed-lighting-installation, smoke-detector-installation
+related: electrical-wiring-installation, dedicated-circuit-installation, gfci-outlet-installation
 ---
 A finished basement is one of the best ways to add living space, and the electrical is a big part of getting it right. We wire basements around Yardley, from planning the layout to passing the final inspection.
 
@@ -409,7 +409,7 @@ h1: Shed & Garage Wiring in Yardley, PA
 title: Shed & Garage Wiring in Yardley, PA | Garage Power in Bucks County
 desc: Shed and garage wiring in Yardley, PA. Power to detached garages and sheds, underground feeders, subpanels, lighting, outlets and EV chargers. Licensed.
 blurb: Power for detached garages, sheds and workshops: underground feeders, subpanels, lighting, outlets, 240-volt tool circuits and EV charger circuits, permitted and inspected.
-related: electrical-subpanel-installation, garage-lighting-installation, ev-charger-installation
+related: dedicated-circuit-installation, gfci-outlet-installation, ev-charger-installation
 ---
 A shed or detached garage without power is just storage. With lights and outlets it's a workshop, a gym or a place to charge the car. We run power to detached garages, sheds and workshops around Yardley, from a single circuit to a full subpanel.
 
@@ -466,7 +466,7 @@ h1: EV Charger Installation in Yardley, PA
 title: EV Charger Installation in Yardley, PA | Level 2 Chargers in Bucks County
 desc: Level 2 EV charger installation in Yardley, PA by a Tesla-certified installer. Tesla, Rivian, Kia, Ford and more. Load calculation, permit and testing included.
 blurb: Level 2 home EV charger installation by a Tesla-certified installer. We check your panel's capacity, run the circuit to your garage or driveway, and install and test chargers for Tesla, Rivian, Ford, Kia and other brands.
-related: electrical-panel-upgrade, dedicated-circuit-installation, shed-garage-wiring
+related: dedicated-circuit-installation, shed-garage-wiring, electrical-wiring-installation
 ---
 A Level 2 charger adds roughly 25 to 30 miles of range per hour, enough to fill most EVs overnight. We're certified by Tesla to install their Level 2 chargers, and we install chargers for every major brand in garages and driveways around Yardley.
 

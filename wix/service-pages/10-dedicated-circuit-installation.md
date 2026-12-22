@@ -122,15 +122,15 @@ Already there from the duplicate. Nothing changes.
 |---|---|---|
 | Label | RELATED | |
 | Heading (H2) | Related Services | |
-| Card: title (H3) | Electrical Panel Upgrade | |
-| Card: text | Replace an outdated or overloaded electrical panel with a modern 200-amp service. We handle the permit, the PECO disconnect and reconnect, the inspection, and label every circuit when we're done. | |
-| Card: link | Learn more → | Electrical Panel Upgrade page |
-| Card: title (H3) | Electric Car Charger Installation | |
-| Card: text | Level 2 home EV charger installation by a Tesla-certified installer. We check your panel's capacity, run the circuit to your garage or driveway, and install and test chargers for Tesla, Rivian, Ford, Kia and other brands. | |
-| Card: link | Learn more → | Electric Car Charger Installation page |
 | Card: title (H3) | Electrical Wiring Installation | |
 | Card: text | New wiring for remodels, additions, attic and basement conversions: circuits, outlets, switches and lighting planned around how you'll use the space, installed to code and inspected. | |
 | Card: link | Learn more → | Electrical Wiring Installation page |
+| Card: title (H3) | Electric Car Charger Installation | |
+| Card: text | Level 2 home EV charger installation by a Tesla-certified installer. We check your panel's capacity, run the circuit to your garage or driveway, and install and test chargers for Tesla, Rivian, Ford, Kia and other brands. | |
+| Card: link | Learn more → | Electric Car Charger Installation page |
+| Card: title (H3) | Switch & Outlet Installation | |
+| Card: text | Add outlets where you need them and replace worn, loose, cracked or warm switches and outlets. We install USB and tamper-resistant outlets and fix the loose connections behind flickering switches. | |
+| Card: link | Learn more → | Switch & Outlet Installation page |
 | Button | See all 23 installation services | Electrical Installation Services page |
 
 ## Strip 5: How a job works

@@ -119,15 +119,15 @@ Already there from the duplicate. Nothing changes.
 |---|---|---|
 | Label | RELATED | |
 | Heading (H2) | Related Services | |
-| Card: title (H3) | Electrical Repair & Troubleshooting | |
-| Card: text | Dead outlets, tripping breakers, flickering lights, buzzing switches and half-working circuits, tracked down methodically and fixed properly. We find the cause instead of guessing, and explain what we found. | |
-| Card: link | Learn more → | Electrical Repair & Troubleshooting page |
-| Card: title (H3) | Switch & Outlet Installation | |
-| Card: text | Add outlets where you need them and replace worn, loose, cracked or warm switches and outlets. We install USB and tamper-resistant outlets and fix the loose connections behind flickering switches. | |
-| Card: link | Learn more → | Switch & Outlet Installation page |
+| Card: title (H3) | Light Fixture Installation | |
+| Card: text | Ceiling lights, chandeliers, pendants, wall sconces and track lighting, installed level, at the right height and on a box rated for the weight. We add new boxes and switches where there's no fixture today. | |
+| Card: link | Learn more → | Light Fixture Installation page |
 | Card: title (H3) | Recessed Lighting Installation | |
 | Card: text | Recessed LED lighting for kitchens, living rooms, basements and baths, laid out for even light without dark spots or glare, on dimmers, and installed in finished ceilings with minimal patching. | |
 | Card: link | Learn more → | Recessed Lighting Installation page |
+| Card: title (H3) | Security & Flood Light Installation | |
+| Card: text | LED floodlights and security lighting for driveways, yards, entrances and commercial lots, with motion sensors, dusk-to-dawn control and aiming that lights your property without blinding the neighbors. | |
+| Card: link | Learn more → | Security & Flood Light Installation page |
 | Button | See all 17 lighting services | Lighting Contractor Services page |
 
 ## Strip 5: How a job works
